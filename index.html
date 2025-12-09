@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="uche okike">
+    <meta name="description" content="Forge Blitz">
+    <title>Forge Blitz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="">
+</head>
+
+<body>
+    <header aria-label="Portfolio Builder Header">
+        <h1>ForgeBlitz Portfolio Builder</h1>
+        <h2><i>Build your personalized rapid-fire portfolio from inputs that generate and preview your custom portfolio in seconds.</i></h2>
+    </header>
+    <main>
+        <section id="portfolioFormSection" aria-labelledby="formHeading">
+            <h2 id="formHeading">Create Your Portfolio</h2>
+            <form id="portfolioForm">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" id="name" placeholder="John Doe"  required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="bio">Bio:</label>
+                    <textarea id="bio" rows="4" required aria-required="true" placeholder="Type Your Bio Here"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="services">Services (comma-seperated):</label>
+                    <textarea id="services" rows="3"></textarea>
+                </div>
+                <div>
+                    <label for="social">Social Media Link:</label>
+                    <input type="url" id="social">
+                </div>
+                <div class="form-group">
+                    <label for="profileImg">Profile Image:</label>
+                    <input type="file" id="profileImg" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label for="theme">Choose Theme:</label>
+                    <select id="theme" aria-label="Select website theme">
+                        <option value="light">Light Theme</option>
+                        <option value="dark">Dark Theme</option>
+                    </select>
+                <div class="form-group">
+                    <button type="button" id="downloadBtn">Generate & Download Portfolio</button>
+                </div>
+            </form> 
+        </section>
+        <section id="preview" aria-labelledby="previewHeading">
+            <h2 id="previewHeading">Portfolio Preview</h2>
+            <h1 id="previewName">Your Name</h1>
+            <p id="previewBio">Your Bio Goes here...</p>
+            <ul id="previewServices">
+                <li>Service 1</li>
+                <li>Service 2</li>
+            </ul>
+            <div id="previewSocial">
+                <a href="#">Social Link</a>
+            </div>
+            <img id="previewImg" src="https://via.placeholder.com/150" alt="profile placeholder">
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
